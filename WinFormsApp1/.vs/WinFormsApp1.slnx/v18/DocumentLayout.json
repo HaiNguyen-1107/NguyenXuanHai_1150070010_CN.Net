@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\winformsrc\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\adminwarehousepagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\adminwarehousepagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\productdetailpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\productdetailpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\cartpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\cartpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\warehousedetailpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\warehousedetailpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\admindashboardpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\admindashboardpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\adminproductpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\adminproductpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\adminhrpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\adminhrpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\mainshellform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\mainshellform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\orderhistorypagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\orderhistorypagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\productlistpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\productlistpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\winformsapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\winformsapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\sharedcontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\sharedcontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\salespagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\salespagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\winformsrc\\winformsapp1\\winformsapp1\\dashboardpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\dashboardpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|D:\\winformsrc\\WinFormsApp1\\winformsapp1\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|D:\\winformsrc\\WinFormsApp1\\winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WarehouseDetailPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\WarehouseDetailPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\WarehouseDetailPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\WarehouseDetailPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\WarehouseDetailPageBuilder.cs",
+              "ViewState": "AgIAAHABAAAAAAAAAADgv3kBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:58:10.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SharedControls.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\SharedControls.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\SharedControls.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\SharedControls.cs",
+              "RelativeToolTip": "WinFormsApp1\\SharedControls.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T03:54:02.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDetailPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\ProductDetailPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ProductDetailPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\ProductDetailPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\ProductDetailPageBuilder.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAADgv1wAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:33:23.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Database.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\Database.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Database.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\Database.cs",
+              "RelativeToolTip": "WinFormsApp1\\Database.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T16:31:37.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminWarehousePageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminWarehousePageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AdminWarehousePageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminWarehousePageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\AdminWarehousePageBuilder.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAADgv2sBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:38:11.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\CartPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\CartPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\CartPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\CartPageBuilder.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAADgv2EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T17:11:19.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboardPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminDashboardPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AdminDashboardPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminDashboardPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\AdminDashboardPageBuilder.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T03:45:21.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminProductPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminProductPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AdminProductPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminProductPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\AdminProductPageBuilder.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAqwNoAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:38:34.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminHRPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminHRPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AdminHRPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\AdminHRPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\AdminHRPageBuilder.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAqwAUBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:56:15.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DashboardPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\DashboardPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\DashboardPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\DashboardPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\DashboardPageBuilder.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAlwNsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:19:34.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainShellForm.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\MainShellForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\MainShellForm.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\MainShellForm.cs",
+              "RelativeToolTip": "WinFormsApp1\\MainShellForm.cs",
+              "ViewState": "AgIAAFUCAAAAAAAAAAAqwFsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:01:08.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderHistoryPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\OrderHistoryPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\OrderHistoryPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\OrderHistoryPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\OrderHistoryPageBuilder.cs",
+              "ViewState": "AgIAAOQBAAAAAAAAAADwv+cBAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T04:33:31.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WinFormsApp1.csproj",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+              "RelativeDocumentMoniker": "WinFormsApp1\\WinFormsApp1.csproj",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+              "RelativeToolTip": "WinFormsApp1\\WinFormsApp1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-18T16:31:17.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductListPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\ProductListPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ProductListPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\ProductListPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\ProductListPageBuilder.cs",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAAwJIBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:34:09.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SalesPageBuilder.cs",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\SalesPageBuilder.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\SalesPageBuilder.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\SalesPageBuilder.cs",
+              "RelativeToolTip": "WinFormsApp1\\SalesPageBuilder.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAswHMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:34:18.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\LoginForm.resx",
+              "RelativeDocumentMoniker": "WinFormsApp1\\LoginForm.resx",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\LoginForm.resx",
+              "RelativeToolTip": "WinFormsApp1\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-16T11:29:08.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\LoginForm.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\LoginForm.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T10:16:55.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\winformsrc\\WinFormsApp1\\WinFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:25.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
